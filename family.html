@@ -1,0 +1,108 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Family & Care | PawFamily</title>
+    <link rel="stylesheet" href="/css/style.css">
+     
+</head>
+<body>
+    <header id="site-header">
+        <a id="brand" href="index.html">🐾 PetFamily</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="adoption.html">Adopt</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign up</a>
+        </nav>
+    </header>
+    <main>
+        <section id="intro">
+            <span id="eyebrow">Your household, one team</span>
+            <h1>Family & Pet Care </h1>
+            <p>Share your home background and organise each pet's daily needs.</p>
+        </section>
+        <section id="section">
+            <section id="family-layout">
+                <article id="panel">
+                    <h2>Family background</h2>
+                    <form id="familyForm">
+                        <label>Family / household name
+                            <input type="text" name="familyName" required>
+                        </label>
+                        <label>Adults in home
+                            <input name="adults" type="number" min="1" value="2">
+                        </label>
+                        <label>Children in home
+                            <input name="children" type="number" min="0" value="0">
+                        </label>
+                        <label>Home type
+                            <select name="homeType">
+                                <option>Apartment</option>
+                                <option>Independent house</option>
+                                <option>Farm / open property</option>
+                            </select>
+                        </label>
+                        <label>Outdoor space
+                            <select name="outdoor">
+                                <option>Balcony</option>
+                                <option>Garden / yard</option>
+                                <option>No outdoor space</option>
+                            </select>
+                        </label>
+                        <label>Main caregiver
+                            <input name="caregiver" required>
+                        </label>
+                        <label>Time available each day
+                            <select name="time">
+                                <option>Less than 1 hour</option>
+                                <option>1-2 hours</option>
+                                <option>2-4 hours</option>
+                                <option>More than 4 hours</option>
+                            </select>
+                        </label>
+                        <label>Family schedule
+                            <textarea name="schedule"></textarea>
+                        </label>
+                        <label>Previous pet experience
+                            <textarea name="experience"></textarea>
+                        </label>
+                        <label>Allergies or household considerations
+                            <textarea name="considerations"></textarea>
+                        </label>
+                        <button id="button" type="button" onclick="showAlert()">Save family profile</button>
+                        <button id="button" type="clear">Save family profile</button>
+                        
+                        <p id="success" id="familyMessage"></p>
+                    </form>
+                </article>
+                
+            </section>
+        </section>
+    </main>
+    
+<footer id="footer">
+    <h2>PetFamily</h2>
+    <section id="quickLinks">
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a>
+        <a href="family.html">Family</a>
+        <a href="adoption.html">Adoption</a>
+    </section>
+    <section id="socialLinks">
+        <a href="https://www.youtube.com/" target="_blank">YouTube</a>
+        <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+    </section>
+    <p id="copyright">
+        © 2026 PetFamily. All Rights Reserved.
+    </p>
+</footer>
+
+
+<script src="/js/script.js"></script>
+
+</body>
+</html>

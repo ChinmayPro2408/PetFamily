@@ -1,0 +1,64 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Login | PawFamily</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header id="site-header">
+        <a id="brand" href="index.html">🐾 PetFamily</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="adoption.html">Adopt</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign up</a>
+        </nav>
+    </header>
+
+    <main id="auth">
+        <article id="auth-card">
+            <span id="eyebrow">PetFamily account</span>
+            <h1>Welcome back 🐾</h1>
+
+            <form id="loginForm">
+                <label>Email
+                    <input type="email" name="email" required>
+                </label>
+
+                <label>Password
+                    <input type="password" name="password" minlength="6" required>
+                </label>
+
+                <button id="button" type="button" onclick="showAlert1()">Log in</button>
+                <p id="loginMessage"></p>
+            </form>
+
+            <p id="notice">New here? <a href="signup.html">Sign up</a></p>
+
+            </article>
+    </main>
+
+<footer id="footer">
+    <h2>PetFamily</h2>
+    <section id="quickLinks">
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a>
+        <a href="family.html">Family</a>
+        <a href="adoption.html">Adoption</a>
+    </section>
+    <section id="socialLinks">
+        <a href="https://www.youtube.com/" target="_blank">YouTube</a>
+        <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+    </section>
+    <p id="copyright">
+        © 2026 PetFamily. All Rights Reserved.
+    </p>
+</footer>
+
+    <script src="/js/script.js"></script>
+</body>
+</html>
